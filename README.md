@@ -227,7 +227,7 @@ Precision and Recall
 
 ## Questions and comments
 Please, address any questions or comments to the authors of the paper. The main developers of this code are:
-* Payap Sirinam (payap.sirinam@mail.rit.edu)
+* Payap Sirinam (payap_siri@rtaf.mi.th)
 * Mohsen Imani (imani.moh@gmail.com)
 * Marc Juarez (marc.juarez@kuleuven.be)
 
