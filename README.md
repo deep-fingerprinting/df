@@ -184,7 +184,7 @@ Top-2 Accuracy: 0.992000
 # Open-World Evaluation
 ## Dataset
 - The dataset format and description are the same as closed-world dataset
-- The dataset can be downloaded from this [link](https://drive.google.com/drive/folders/1EDgNIM98PlayyUplKbaviHlDpVhVa1yS?usp=sharing)
+- The dataset can be downloaded from this [link](https://1drv.ms/f/c/5288756c4cd30b46/QkYL00xsdYgggFKFWQAAAAAAEuyscQHEquqzfg)
 
 ## Reproduce Results
 First of all, you will need to download the corresponding dataset and place it in: 
